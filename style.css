@@ -332,6 +332,11 @@ tbody tr:last-child td { border-bottom: 0; }
 .link-card strong { display: block; }
 .link-card span { color: var(--muted); font-size: .95rem; }
 
+.story { max-width: 760px; }
+.story h2 { margin-top: 1.6em; font-size: 1.6rem; }
+.story h2:first-child { margin-top: 0; }
+.signature { display: inline-block; font-size: 1.8rem; font-weight: 700; }
+
 .footer { border-top: 1px solid var(--border); padding-block: 28px; color: var(--muted); font-size: .92rem; }
 .footer-inner { display: flex; justify-content: space-between; gap: 12px; flex-wrap: wrap; }
 
