@@ -26,7 +26,7 @@ jobs:
       - name: Collect the site
         run: |
           mkdir _site
-          cp -r index.html sarah.html style.css assets _site/
+          cp -r index.html sarah.html sarah-it.html style.css assets _site/
 
       - uses: actions/upload-pages-artifact@v3
         with:
